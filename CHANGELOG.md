@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.6](https://github.com/statnett/github-workflows/compare/v0.4.5...v0.4.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* **lint-pr:** don't use insecure pull_request_target ([#178](https://github.com/statnett/github-workflows/issues/178)) ([220dc16](https://github.com/statnett/github-workflows/commit/220dc16c3bea2d9f7fe4d4236d9aa9c6955bf29c))
+
 ## [0.4.5](https://github.com/statnett/github-workflows/compare/v0.4.4...v0.4.5) (2026-04-20)
 
 
